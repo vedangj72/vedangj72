@@ -41,7 +41,7 @@ Building mobile, web, backend, real-time, and developer-tooling projects with Ko
 
 <div align="center">
 
-## 💜 A Special Milestone — =4,500+ Downloads
+## 💜 A Special Milestone = 4,500+ Downloads
 
 ### [KitFlow](https://kitflow.in)
 
@@ -63,7 +63,7 @@ Thank you to everyone supporting my open-source journey! 💜
 
 <img align="right" width="300" alt="Developer coding" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-📱 Android & KMP Engineer with 2+ years of experience, 2 published Android apps, and an open-source KMP SDK on Maven Central.
+📱 Android & KMP Engineer with 2.5+ years of experience, 2 published Android apps, and an open-source KMP SDK on Maven Central.
 
 ⚡ Building mobile, web, backend, real-time AI, media, and developer-tooling projects from Pune, India.
 
