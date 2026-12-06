@@ -41,11 +41,11 @@ Building mobile, web, backend, real-time, and developer-tooling projects with Ko
 
 <div align="center">
 
-## 💜 A Special Milestone = 4,500+ Downloads
+## 💜 A Special Milestone  4,500+ Downloads
 
 ### [KitFlow](https://kitflow.in)
 
-![Downloads](https://img.shields.io/badge/Downloads-3%2C000%2B-6F42C1?style=for-the-badge)
+![Downloads](https://img.shields.io/badge/Downloads-4%2C500%2B-6F42C1?style=for-the-badge)
 
 My first open-source Kotlin Multiplatform UI SDK, featuring pre-built components, responsive layouts, and adaptive navigation for Compose Multiplatform.
 
